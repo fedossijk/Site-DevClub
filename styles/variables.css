@@ -1,0 +1,95 @@
+:root {
+
+    /* ===========================
+       CORES
+    =========================== */
+
+    --color-bg: #050816;
+    --color-surface: rgba(15, 23, 42, .45);
+
+    --color-primary: #00E5FF;
+    --color-secondary: #7C3AED;
+    --color-accent: #FF4D9D;
+
+    --color-heading: #FFFFFF;
+    --color-text: #C8D4F2;
+    --color-muted: #7E8CA8;
+
+    --color-border: rgba(255,255,255,.08);
+
+    /* ===========================
+       GRADIENTES
+    =========================== */
+
+    --gradient-primary: linear-gradient(
+        135deg,
+        #00E5FF 0%,
+        #7C3AED 55%,
+        #FF4D9D 100%
+    );
+
+    --gradient-dark: linear-gradient(
+        180deg,
+        #050816 0%,
+        #0B1023 100%
+    );
+
+    --gradient-glow: radial-gradient(
+        circle,
+        rgba(0,229,255,.25),
+        transparent 70%
+    );
+
+    --glass-bg: rgba(255,255,255,.04);
+
+    /* ===========================
+       TIPOGRAFIA
+    =========================== */
+
+    --font-title: "Space Grotesk", sans-serif;
+    --font-text: "Inter", sans-serif;
+    --font-code: "JetBrains Mono", monospace;
+
+    /* ===========================
+       CONTAINER
+    =========================== */
+
+    --container-width: 1280px;
+
+    /* ===========================
+       ESPAÇAMENTOS
+    =========================== */
+
+    --spacing-xs: .5rem;
+    --spacing-sm: 1rem;
+    --spacing-md: 2rem;
+    --spacing-lg: 4rem;
+    --spacing-xl: 6rem;
+
+    /* ===========================
+       BORDAS
+    =========================== */
+
+    --radius-sm: 10px;
+    --radius-md: 18px;
+    --radius-lg: 30px;
+    --radius-full: 999px;
+
+    /* ===========================
+       SOMBRAS
+    =========================== */
+
+    --shadow-primary: 0 20px 60px rgba(0,229,255,.18);
+
+    --glow-primary: 0 0 60px rgba(0,229,255,.30);
+    --glow-secondary: 0 0 80px rgba(124,58,237,.30);
+
+    /* ===========================
+       TRANSIÇÕES
+    =========================== */
+
+    --transition-fast: .25s ease;
+    --transition-normal: .35s ease;
+    --transition-slow: .6s ease;
+
+}

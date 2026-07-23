@@ -1,0 +1,280 @@
+html {
+
+    scroll-behavior: smooth;
+
+}
+
+
+body {
+
+    font-family: var(--font-text);
+
+    background: var(--color-bg);
+
+    color: var(--color-heading);
+
+    overflow-x: hidden;
+
+    min-height: 100vh;
+
+    text-rendering: optimizeLegibility;
+
+    -webkit-font-smoothing: antialiased;
+
+}
+
+/* ===========================
+   LINKS
+=========================== */
+
+a {
+
+    text-decoration: none;
+
+    color: inherit;
+
+}
+
+/* ===========================
+   BOTÕES
+=========================== */
+
+button {
+
+    cursor: pointer;
+
+    border: none;
+
+    background: none;
+
+}
+
+img {
+
+    display: block;
+
+    max-width: 100%;
+
+}
+
+h1,
+h2,
+h3,
+h4 {
+
+    font-family: var(--font-title);
+
+    font-weight: 800;
+
+    line-height: 1.05;
+
+    letter-spacing: -2px;
+}
+
+p {
+
+    color: var(--color-text);
+}
+
+::selection {
+
+    background: #00E5FF;
+
+    color: #05070D;
+
+}
+
+.container {
+
+    width: min(1280px, 92%);
+
+    margin-inline: auto;
+}
+
+section {
+
+    position: relative;
+
+    width: 100%;
+
+    padding: 100px 0;
+}
+
+section::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    width: 1px;
+
+    height: 100%;
+
+    background:
+
+        linear-gradient(transparent,
+
+            rgba(91, 140, 255, .12),
+
+            transparent);
+
+}
+
+body::before {
+
+    content: "";
+
+    position: fixed;
+
+    inset: 0;
+
+    background-image:
+
+        linear-gradient(rgba(255, 255, 255, .03) 1px,
+            transparent 1px),
+
+        linear-gradient(90deg,
+            rgba(255, 255, 255, .03) 1px,
+            transparent 1px);
+
+    background-size: 60px 60px;
+
+    pointer-events: none;
+
+    z-index: -5;
+
+}
+
+.background-effects {
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: -10;
+
+    overflow: hidden;
+
+}
+
+.background-effects::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 900px;
+
+    height: 900px;
+
+    border-radius: 50%;
+
+    background:
+
+        radial-gradient(rgba(91, 140, 255, .18),
+
+            transparent 70%);
+
+    top: -250px;
+
+    left: -200px;
+
+    animation: floatGlow 18s ease infinite;
+
+}
+
+.background-effects::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 900px;
+
+    height: 900px;
+
+    border-radius: 50%;
+
+    background:
+
+        radial-gradient(rgba(124, 58, 237, .18),
+
+            transparent 70%);
+
+    bottom: -300px;
+
+    right: -200px;
+
+    animation: floatGlow2 22s ease infinite;
+
+}
+
+/*=====================================
+PARTÍCULAS
+=====================================*/
+
+.particle {
+
+    position: absolute;
+
+    width: 3px;
+
+    height: 3px;
+
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, .8);
+
+    box-shadow: 0 0 12px rgba(91, 140, 255, .8);
+
+    animation: particleFloat linear infinite;
+
+}
+
+/*=====================================
+MOUSE LIGHT
+=====================================*/
+
+.mouse-light {
+
+    position: fixed;
+
+    width: 420px;
+
+    height: 420px;
+
+    border-radius: 50%;
+
+    pointer-events: none;
+
+    z-index: -2;
+
+    background:
+
+        radial-gradient(circle,
+
+            rgba(0, 229, 255, .12),
+
+            rgba(124, 58, 237, .08),
+
+            transparent 72%);
+
+    filter: blur(40px);
+
+    transform: translate(-50%, -50%);
+
+    transition:
+
+        transform .08s linear,
+
+        opacity .4s;
+
+    opacity: .75;
+
+}

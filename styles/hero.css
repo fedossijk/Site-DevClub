@@ -1,0 +1,316 @@
+#hero {
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    min-height: 100vh;
+
+    padding: 140px 0 80px;
+
+    overflow: hidden;
+
+}
+
+.hero-container {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 20px;
+
+    width: 90%;
+
+    overflow: hidden;
+}
+
+
+.hero-content {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-title {
+
+    font-size: clamp(4rem, 8vw, 7rem);
+
+    font-weight: 900;
+
+    line-height: .95;
+
+    letter-spacing: -4px;
+
+    color: white;
+
+}
+
+.hero-title span {
+
+    color: #5B8CFF;
+
+}
+
+.hero-description {
+
+    margin-top: 30px;
+
+    font-size: 1.15rem;
+
+    line-height: 1.8;
+
+    color: #9CA3AF;
+
+    max-width: 540px;
+
+}
+
+.hero-buttons {
+
+    display: flex;
+
+    gap: 24px;
+
+    margin-top: 45px;
+
+}
+
+.hero-stats {
+
+    display: flex;
+
+    gap: 50px;
+
+    margin-top: 70px;
+
+    flex-wrap: wrap;
+
+}
+
+.hero-visual {
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    width: 100%;
+
+    overflow: hidden;
+}
+
+.planet {
+
+    position: relative;
+
+    width: 100%;
+
+    max-width: 560px;
+
+    aspect-ratio: 1;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    animation: planetFloat 10s ease-in-out infinite;
+
+    filter:
+        drop-shadow(0 0 35px rgba(91, 140, 255, .28)) drop-shadow(0 0 70px rgba(124, 58, 237, .15));
+
+}
+
+.planet-core {
+
+    width: 240px;
+
+    height: 240px;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(circle at 35% 30%,
+            #8FD8FF,
+            #4F8BFF 45%,
+            #273B82 100%);
+
+    box-shadow:
+        0 0 35px rgba(0, 229, 255, .25),
+        0 0 90px rgba(124, 58, 237, .20),
+        0 0 180px rgba(0, 229, 255, .15);
+
+    animation: corePulse 5s ease-in-out infinite;
+
+    box-shadow:
+
+        0 0 25px rgba(0, 229, 255, .55),
+
+        0 0 60px rgba(124, 58, 237, .30);
+}
+
+.planet-ring {
+
+    position: absolute;
+
+    width: 420px;
+
+    height: 420px;
+
+    border-radius: 50%;
+
+    border: 2px solid transparent;
+
+    border-top: 2px solid #00E5FF;
+
+    border-right: 2px solid rgba(124, 58, 237, .7);
+
+    animation: ringRotate 20s linear infinite;
+
+    filter: drop-shadow(0 0 20px rgba(0, 229, 255, .4));
+
+}
+
+.ring-2 {
+
+    position: absolute;
+
+    width: 500px;
+
+    height: 500px;
+
+    border-radius: 50%;
+
+    border: 2px solid transparent;
+
+    border-bottom: 2px solid #FF4D9D;
+
+    border-left: 2px solid rgba(255, 255, 255, .35);
+
+    animation: ringRotateReverse 25s linear infinite;
+
+}
+
+.planet-ring::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 12px;
+
+    height: 12px;
+
+    border-radius: 50%;
+
+    background: #00E5FF;
+
+    top: -6px;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    box-shadow: 0 0 18px #00E5FF;
+
+}
+
+.ring-2::before {
+
+    background: #FF4D9D;
+
+    box-shadow: 0 0 18px #FF4D9D;
+
+}
+
+
+/*====================================
+PLANET ANIMATIONS
+====================================*/
+
+@keyframes planetFloat {
+
+    0% {
+
+        transform:
+            translateY(0) rotate(-4deg);
+
+    }
+
+    50% {
+
+        transform:
+            translateY(-16px) rotate(4deg);
+
+    }
+
+    100% {
+
+        transform:
+            translateY(0) rotate(-4deg);
+
+    }
+
+}
+
+@keyframes ringRotate {
+
+    from {
+
+        transform: rotate(0deg);
+
+    }
+
+    to {
+
+        transform: rotate(360deg);
+
+    }
+
+}
+
+@keyframes ringRotateReverse {
+
+    from {
+
+        transform: rotate(360deg);
+
+    }
+
+    to {
+
+        transform: rotate(0deg);
+
+    }
+
+}
+
+@keyframes corePulse {
+
+    0% {
+
+        transform: scale(1);
+
+    }
+
+    50% {
+
+        transform: scale(1.08);
+
+    }
+
+    100% {
+
+        transform: scale(1);
+
+    }
+
+}

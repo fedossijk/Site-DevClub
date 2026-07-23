@@ -1,0 +1,195 @@
+@keyframes floatGlow {
+
+    0% {
+
+        transform: translate(0, 0);
+
+    }
+
+    50% {
+
+        transform: translate(120px, 60px);
+
+    }
+
+    100% {
+
+        transform: translate(0, 0);
+
+    }
+
+}
+
+@keyframes floatGlow2 {
+
+    0% {
+
+        transform: translate(0, 0);
+
+    }
+
+    50% {
+
+        transform: translate(-120px, -60px);
+
+    }
+
+    100% {
+
+        transform: translate(0, 0);
+
+    }
+
+}
+
+@keyframes particleFloat {
+
+    from {
+
+        transform: translateY(110vh);
+
+        opacity: 0;
+
+    }
+
+    20% {
+
+        opacity: .8;
+
+    }
+
+    80% {
+
+        opacity: .8;
+
+    }
+
+    to {
+
+        transform: translateY(-20vh);
+
+        opacity: 0;
+
+    }
+
+}
+
+.intro-word.active {
+
+    opacity: 1;
+
+    transform: scale(1);
+
+    color: white;
+
+    text-shadow:
+
+        0 0 25px rgba(91, 140, 255, .7),
+
+        0 0 70px rgba(91, 140, 255, .45),
+
+        0 0 120px rgba(124, 58, 237, .30);
+
+}
+
+/*=====================================
+TIMELINE
+=====================================*/
+
+.timeline-card {
+
+    opacity: 0;
+
+    transform: translateY(80px);
+
+    transition:
+
+        opacity .8s,
+
+        transform .8s;
+
+}
+
+.timeline-card.show {
+
+    opacity: 1;
+
+    transform: translateY(0);
+
+}
+
+.timeline-card {
+
+    transition: .45s;
+
+}
+
+.timeline-card:hover {
+
+    transform: translateY(-14px);
+
+}
+
+.timeline-number {
+
+    transition: .45s;
+
+}
+
+.timeline-item:hover .timeline-number {
+
+    transform: scale(1.15);
+
+}
+
+@keyframes orbitRotate {
+
+    from {
+
+        transform: translate(-50%, -50%) rotate(0deg);
+
+    }
+
+    to {
+
+        transform: translate(-50%, -50%) rotate(360deg);
+
+    }
+
+}
+
+@keyframes logoMove {
+
+    from {
+
+        transform: translateX(0);
+
+    }
+
+    to {
+
+        transform: translateX(-50%);
+
+    }
+
+}
+
+@keyframes ctaGlow {
+
+    from {
+
+        transform: scale(1);
+
+        filter: blur(90px);
+
+    }
+
+    to {
+
+        transform: scale(1.25);
+
+        filter: blur(130px);
+
+    }
+
+}
